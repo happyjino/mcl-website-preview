@@ -1,0 +1,367 @@
+@charset "UTF-8";
+
+.mg-b5{margin-bottom:5px;}
+.mg-b10{margin-bottom:10px;}
+.mg-tb5{margin:5px 0;}
+.mg-t10-b5{margin:10px 0 5px 0;}
+.mg-l30{margin-left:30px;}
+.pd-t10{padding-top:10px;}
+.b-right{border-right: 1px solid #d8d8d8; }
+
+.board .deleted, .board .deleted * { text-decoration: line-through !important; color: #999999 !important;}
+input.dark { background-color: #eeeeee !important; }
+
+.file-icon { background: url("../img/file_icon.png") no-repeat; padding-left: 30px; }  
+.file-icon.bmp { background: url("../img/attach_bmp.gif") no-repeat 0 2px;  }  
+.file-icon.doc { background: url("../img/attach_doc.gif") no-repeat 0 2px;  }  
+.file-icon.docx { background: url("../img/attach_docx.gif") no-repeat 0 2px;  }  
+.file-icon.gif { background: url("../img/attach_gif.gif") no-repeat 0 2px;  }  
+.file-icon.hwp { background: url("../img/attach_hwp.gif") no-repeat 0 2px;  }  
+.file-icon.jpg { background: url("../img/attach_jpg.gif") no-repeat 2px;  }  
+.file-icon.pdf { background: url("../img/attach_pdf.gif") no-repeat 0 2px;  }  
+.file-icon.png { background: url("../img/attach_png.gif") no-repeat 0 2px;  }  
+.file-icon.ppt { background: url("../img/attach_ppt.gif") no-repeat 0 2px;  }  
+.file-icon.pptx { background: url("../img/attach_pptx.gif") no-repeat 0 2px;  }  
+.file-icon.txt { background: url("../img/attach_txt.gif") no-repeat 0 2px;  }  
+.file-icon.xls { background: url("../img/attach_xls.gif") no-repeat 0 2px;  }  
+.file-icon.xlsx { background: url("../img/attach_xlsx.gif") no-repeat 0 2px;  }  
+.file-icon.zip { background: url("../img/attach_zip.gif") no-repeat 0 2px;  }  
+
+.captcha.captchaRefresh {background: url("../img/captcha_refresh.png") no-repeat ;width: 16px; height: 16px; display: inline-block;} 
+.captcha.captchaSound {background: url("../img/captcha_volume.png") no-repeat ;width: 16px; height: 16px; display: inline-block;}
+
+.board .depth-1 {margin-left: 20px;}
+.board .depth-2 {margin-left: 40px;}
+.board .depth-3 {margin-left: 80px;}
+.board .depth-4 {margin-left: 100px;}
+.board .depth-5 {margin-left: 120px;}
+
+pre  {
+ white-space: pre-wrap;       /* css-3 */
+ white-space: -moz-pre-wrap;  /* Mozilla, since 1999 */
+ white-space: -pre-wrap;      /* Opera 4-6 */
+ white-space: -o-pre-wrap;    /* Opera 7 */
+ word-wrap: break-word;       /* Internet Explorer 5.5+ */
+}
+
+/* write - 게시글 복사
+.alert, .alert h4 {
+    color: #c09853;
+}
+.alert {
+    padding: 8px 35px 8px 14px;
+    margin-bottom: 10px;
+    text-shadow: 0 1px 0 rgba(255,255,255,0.5);
+    background-color: #fcf8e3;
+    border: 1px solid #fbeed5;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    border-radius: 4px;
+}
+.alert .close {
+    position: relative;
+    top: -2px;
+    right: -21px;
+    line-height: 20px;
+}
+button.close {
+    padding: 0;
+    cursor: pointer;
+    background: transparent;
+    border: 0;
+    -webkit-appearance: none;
+}
+.close {
+    float: right;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 20px;
+    color: #000000;
+    text-shadow: 0 1px 0 #ffffff;
+    opacity: 0.2;
+    filter: alpha(opacity=20);
+}
+ */
+.bn-history01.type01 .adm-chk {
+    float: left;
+    margin: 0 0 10px 0;
+    color: #222;
+    font-weight: 600;
+}
+
+.bn-write-common01.type01 .b-input.wp-80 { width : 80%; }
+
+.b-confirm { background : #000; color: #fff; padding : 5px }
+
+/* 게시판 검색어 레이블은 화면에서만 숨긴다. */
+.b-search-wrap > label.sr-only[for^="board-search-value-"] {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	border: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+/* 교원 Publications 목록 */
+.bn-list-publication .publication-details .publication-research-field {
+	background: url("../../../../_res/unist/_share/img/faculty/ico-research.png") no-repeat top left / 20px 20px;
+	overflow-wrap: anywhere;
+}
+
+.bn-list-publication .publication-research-label {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+.b-professor .publication-classification-panel {
+	margin: 0 0 32px;
+	padding: 24px;
+	border: 1px solid #d5dfe8;
+	border-radius: 8px;
+	background: #f6f8fb;
+}
+
+.b-professor .publication-classification-panel > h4 {
+	margin: 0 0 20px;
+	color: #111;
+	font-size: 28px;
+	font-weight: 700;
+	line-height: 1.35;
+}
+
+.b-professor .publication-classification + .publication-classification {
+	margin-top: 16px;
+}
+
+.b-professor .publication-classification > p {
+	margin: 0 0 8px;
+	color: #17365e;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 1.65;
+}
+
+.b-professor .publication-classification > ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.b-professor .publication-classification a {
+	display: block;
+	padding: 7px 12px;
+	border: 1px solid #b7c6d6;
+	border-radius: 4px;
+	background: #fff;
+	color: #17365e;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 1.5;
+	overflow-wrap: anywhere;
+}
+
+.b-professor .publication-classification a:hover,
+.b-professor .publication-classification a[aria-current="true"] {
+	border-color: #061e4b;
+	background: #061e4b;
+	color: #fff;
+}
+
+.b-professor .publication-classification a:focus-visible {
+	outline: 2px solid #061e4b;
+	outline-offset: 2px;
+}
+
+@media (max-width: 767px) {
+	.b-professor .publication-classification-panel {
+		padding: 16px;
+	}
+
+	.b-professor .publication-classification-panel > h4 {
+		font-size: 25px;
+	}
+
+	.b-professor .publication-classification a {
+		padding: 8px 10px;
+	}
+}
+
+.bn-list-publication .publication-thumbnail {
+	display: block;
+	width: min(160px, 100%);
+	/*aspect-ratio: 4 / 3;*/
+	object-fit: contain;
+	border-radius: 6px;
+	background-color: #f3f6fa;
+	margin-bottom: 12px;
+}
+
+@media (min-width: 769px) {
+	.bn-list-publication .list-publication > .publication-has-thumbnail {
+		display: grid;
+		grid-template-columns: 160px minmax(0, 1fr);
+		column-gap: 20px;
+		align-items: start;
+	}
+
+	.bn-list-publication .publication-has-thumbnail > .publication-thumbnail {
+		grid-area: 1 / 1 / 4 / 2;
+		margin-bottom: 0;
+	}
+
+	.bn-list-publication .publication-has-thumbnail > .b-label {
+		grid-area: 1 / 2;
+		justify-self: start;
+	}
+
+	.bn-list-publication .publication-has-thumbnail > .b-title {
+		grid-area: 2 / 2;
+	}
+
+	.bn-list-publication .publication-has-thumbnail > .publication-details {
+		grid-area: 3 / 2;
+	}
+
+	.bn-list-publication .publication-has-thumbnail > .publication-image-details {
+		grid-area: 4 / 1 / 5 / -1;
+	}
+}
+
+.bn-list-publication .publication-image-details {
+	margin-top: 18px;
+	border: 1px solid #d7e1ed;
+	border-radius: 6px;
+}
+
+.bn-list-publication .publication-image-details > summary {
+	padding: 12px 16px;
+	color: #001b54;
+	background: #f5f8fc;
+	font-weight: 600;
+	cursor: pointer;
+	border-radius: 5px;
+}
+
+.bn-list-publication .publication-image-details > summary:focus-visible {
+	outline: 2px solid #004bae;
+	outline-offset: 2px;
+}
+
+.bn-list-publication .publication-image-panel {
+	display: grid;
+	justify-items: center;
+	gap: 16px;
+	padding: 16px;
+}
+
+.bn-list-publication .publication-image-panel img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+@media (max-width: 768px) {
+	.bn-list-publication .publication-details > ul {
+		flex-wrap: wrap;
+	}
+}
+
+/* Students 프로필 사진은 소개글 길이와 독립된 비율로 표시한다. */
+.bn-list-student.type01 > ul > li {
+	background-color: #eff3f6;
+}
+
+.bn-list-student.type01 > ul > li .b-img-box {
+	position: relative;
+	align-self: flex-start;
+	flex: 0 0 auto;
+	width: min(38%, 220px);
+	height: auto;
+	aspect-ratio: 4 / 5;
+}
+
+.bn-list-student.type01 > ul > li .b-img-box a {
+	position: absolute;
+	inset: 0;
+}
+
+.bn-list-student.type01 > ul > li .b-img-box img {
+	display: block;
+	object-position: center 30%;
+}
+
+.bn-list-student.type01 > ul > li .b-con-box {
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+@media (min-width: 769px) {
+	.bn-list-student.type01 > ul {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 24px;
+	}
+
+	.bn-list-student.type01 > ul > li .b-con-box {
+		margin-left: 0;
+		padding: 20px;
+	}
+}
+
+@media (max-width: 480px) {
+	.bn-list-student.type01 > ul > li .b-img-box {
+		width: 100%;
+		max-height: 240px;
+		aspect-ratio: 4 / 3;
+	}
+}
+
+/* Students 카드에서 에디터로 복사된 흰 문단 배경을 제외한다. */
+.bn-list-student .b-student-intro [style*="background-color: rgb(255, 255, 255)"] {
+	background-color: transparent !important;
+}
+
+/* 뉴스레터 구독 팝업 키보드 조작 */
+#register-new .b-con-box > :is(input[type="radio"], input[type="checkbox"]) {
+	display: block;
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+}
+
+#register-new .b-con-box > input:focus-visible + label {
+	outline: 2px solid #004BAE;
+	outline-offset: 3px;
+}
+
+#register-new .close-top {
+	top: 20px;
+	right: 25px;
+	width: 24px;
+	height: 24px;
+	padding: 0;
+	border: 0;
+}
+
+@media (max-width: 768px) {
+	#register-new {
+		z-index: 10001;
+	}
+}
+
+#register-new .close-top:focus-visible {
+	outline: 2px solid #fff;
+	outline-offset: 2px;
+}

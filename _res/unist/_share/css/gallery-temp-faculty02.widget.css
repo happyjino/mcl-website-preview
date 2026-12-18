@@ -1,0 +1,8 @@
+/* 게시물 0건 안내. 슬라이더(약 380px)를 대체하는 자리라 여백을 크게 잡아
+   섹션이 갑자기 납작해지지 않게 한다 */
+.main-content-inner04 .b-no-post{padding:120px 0;text-align:center;}
+.main-content-inner04 .b-no-post span{display:inline-block;font-size:16px;line-height:150%;font-weight:500;color:#999;letter-spacing:-0.02em;}
+@media (max-width:1024px){
+	.main-content-inner04 .b-no-post{padding:60px 0;}
+	.main-content-inner04 .b-no-post span{font-size:15px;}
+}

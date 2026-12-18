@@ -1,0 +1,101 @@
+@charset "UTF-8";
+
+@import url(guide.css);
+@import url(table.css);
+
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,400;1,100&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('../../../../vendor/pretendard/Pretendard.css');
+
+/* Apply for temp01,02,03,04 */
+@import url(temp.css);
+
+body{font-family: 'Pretendard', sans-serif;font-size: 16px;line-height: 160%;}
+
+#editorFrame0{height: 600px !important;}
+
+
+/* ========================================= */
+/* 레이어 팝업 디자인 추가 */
+/* ========================================= */
+
+.layer-popup-wrap{position: absolute;inset: 0;display: flex;flex-direction: column;align-items: center;width: 100%;height: 100%;min-height: 100dvh;overflow: auto;z-index: 1000000;box-sizing: border-box;padding-top: 70px;padding-bottom: 70px;}
+.layer-popup-wrap > div:not(.btn-box){max-width: 1020px;}
+body:has(.layer-popup-wrap):before{content: '';background: rgba(0, 0, 0, 0.5);position: fixed;inset: 0;z-index: 10001;}
+body:has(.layer-popup-wrap.hide-pop):before{display: none;}
+
+/* 팝업 본문 (이미지 영역) */
+.layer-popup-wrap > div:not(.btn-box) img { display: block; width: 100%; height: auto; }
+
+/* 팝업 하단 버튼 박스 영역 (단순한 레이아웃) */
+.layer-popup-wrap .btn-box { display: flex; justify-content: center; gap: 13px; margin-top: 25px; }
+.layer-popup-wrap .btn-box .btn-layer-close { display: flex; align-items: center; gap: 10px; padding: 16px 24px; background-color: #001a54; border-radius: 99px; font-family: Pretendard; font-style: normal; font-weight: 700; font-size: 15px; line-height: 17px; letter-spacing: -.02em; color: #fff; }
+.layer-popup-wrap .btn-box .btn-layer-close:after { content: ''; width: 11px; height: 11px; background: url(../img/common/btn-layer-close-ico.png) no-repeat center / 100% auto; }
+.layer-popup-wrap .btn-box .btn-layer-close:last-child { background-color: #004bae; }
+
+.unist-temp01 .layer-popup-wrap,
+.unist-temp02 .layer-popup-wrap,
+.unist-temp03 .layer-popup-wrap,
+.unist-temp04 .layer-popup-wrap{position: fixed;}
+body.unist-temp01:has(.layer-popup-wrap),
+body.unist-temp02:has(.layer-popup-wrap),
+body.unist-temp03:has(.layer-popup-wrap),
+body.unist-temp04:has(.layer-popup-wrap){overflow-y: hidden;}
+body.unist-temp01:has(.layer-popup-wrap.hide-pop),
+body.unist-temp02:has(.layer-popup-wrap.hide-pop),
+body.unist-temp03:has(.layer-popup-wrap.hide-pop),
+body.unist-temp04:has(.layer-popup-wrap.hide-pop){overflow-y: auto;}
+
+@media(min-height: 900px){
+	.layer-popup-wrap{justify-content: center;padding: 20px 0;}
+}
+
+@media(max-width: 768px){
+	.layer-popup-wrap .btn-box { gap: 10px; margin-top: 15px; }
+	.layer-popup-wrap .btn-box .btn-layer-close { gap: 8px; padding: 12px; font-size: 14px; }
+	.layer-popup-wrap .btn-box .btn-layer-close:after { width: 9px }
+}
+
+._share-site header{z-index:9999;position:absolute;left:0;width:100%;}
+._share-site .header-inner .link-giving{display: none;}
+._share-site .header-wrap .util-wrap{display: none;}
+._share-site .language{display: none;}
+
+._share-site .gnb-box{padding: 0;}
+._share-site .gnb-box > ul > li > a{padding: 0 15px;}
+._share-site .lnb-box .lnb-menu > li > ul > li .lnb-depth03{display: block;margin-left: 10px;}
+._share-site .lnb-box .lnb-menu > li > ul > li .lnb-depth03 a{font-weight: 500;}
+._share-site .lnb-box .lnb-menu > li > ul > li .lnb-depth03 a:before{height: 1px;top: 8px;border-radius: 0;}
+
+@media print {
+	body{
+		min-width: 1025px;
+	}
+}
+
+/* 레이어 팝업 2개 이상: 겹치지 않고 나란히(최대 2열, 넘치면 스크롤). 래핑은 cms-common.js 가 한다. */
+body:has(> .layer-popup-overlay .layer-popup-wrap:not(.hide-pop, .hide-important, [hidden])) { overflow-y: hidden; }
+body:has(> .layer-popup-overlay .layer-popup-wrap:not(.hide-pop, .hide-important, [hidden]))::before { display: block; }
+body:has(> .layer-popup-overlay):not(:has(> .layer-popup-overlay .layer-popup-wrap:not(.hide-pop, .hide-important, [hidden])))::before { display: none; }
+
+body > .layer-popup-overlay { position: fixed; inset: 0; z-index: 1000000; box-sizing: border-box; display: none; overflow: auto; overscroll-behavior: contain; padding: 12px; }
+body > .layer-popup-overlay:has(.layer-popup-wrap:not(.hide-pop, .hide-important, [hidden])) { display: grid; }
+.layer-popup-overlay > .layer-popup-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 430px), 1fr)); gap: 16px; align-items: start; width: min(100%, 1020px); margin: auto; }
+.layer-popup-grid > .layer-popup-wrap { position: static; inset: auto; width: 100%; height: auto; min-height: 0; max-width: 100%; min-width: 0; padding: 0; overflow: visible; overflow-wrap: anywhere; }
+.layer-popup-grid > .layer-popup-wrap > :not(.btn-box) { max-width: 100%; }
+.layer-popup-grid > .layer-popup-wrap > p > a:has(> img) > br:last-child { display: none; }
+.layer-popup-grid > .layer-popup-wrap img { display: block; margin-inline: auto; max-width: 100%; max-height: clamp(80px, 100dvh - 120px, 400px); width: auto; height: auto; object-fit: contain; }
+.layer-popup-grid > .layer-popup-wrap .btn-box { flex-wrap: wrap; max-width: 100%; margin-top: 12px; }
+
+@media (max-width: 1050px) {
+	.layer-popup-grid > .layer-popup-wrap .btn-box { gap: 6px; }
+	.layer-popup-grid > .layer-popup-wrap .btn-box .btn-layer-close { gap: 5px; padding: 11px 10px; font-size: 12px; }
+}
+@media (max-width: 768px) {
+	.layer-popup-overlay > .layer-popup-grid { grid-template-columns: minmax(0, 1fr); }
+	.layer-popup-grid:has(> .layer-popup-wrap:nth-child(2 of .layer-popup-wrap:not(.hide-pop, .hide-important, [hidden]))) > .layer-popup-wrap img { max-height: clamp(80px, 50dvh - 80px, 400px); }
+}

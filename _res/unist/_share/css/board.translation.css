@@ -1,0 +1,3 @@
+.board.list.co-board:not(.en) .b-total.en{display:none;}
+
+.board.list.co-board.en .b-total:not(.en){display:none;}

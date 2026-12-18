@@ -1,0 +1,7 @@
+/* 게시물 0건 안내. li 로 넣어 .inner03-list 의 상·하 보더를 그대로 받는다 */
+.main-content-inner03 .inner03-list li.b-no-post{padding:60px 0;text-align:center;}
+.main-content-inner03 .inner03-list li.b-no-post span{display:inline-block;font-size:16px;line-height:150%;font-weight:500;color:#999;letter-spacing:-0.02em;}
+@media (max-width:1024px){
+	.main-content-inner03 .inner03-list li.b-no-post{padding:40px 0;}
+	.main-content-inner03 .inner03-list li.b-no-post span{font-size:15px;}
+}
